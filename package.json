@@ -13,6 +13,7 @@
   "types": "./src/lib.d.ts",
   "exports": {
     ".": {
+      "react-native": "./src/lib.react-native.js",
       "import": "./src/lib.mjs",
       "require": "./src/lib.js"
     }
